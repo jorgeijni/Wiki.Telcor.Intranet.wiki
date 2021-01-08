@@ -30,8 +30,10 @@
 
 //Definición de permisos desde .Net Core y consumo de permiso desde Angular
 //.Net Core
+
    var userManagement = administration.CreateChildPermission("Administration.UserManagement");
        userManagement.CreateChildPermission("Administration.UserManagement.CreateUser");
 
 // Angular
+   
    abp.auth.isGranted('Pages_Administration_Certificado_Approve');
