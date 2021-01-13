@@ -1,4 +1,4 @@
-# Si el frontend lanza un error desconocido que se producte en el servidor los pasos a seguir son los siguientes
+# Si el frontend lanza un error desconocido que se produce en el servidor los pasos a seguir son los siguientes
 
 1. Ponemos un punto de interrupcion en el proyecto Host , en la clase ExceptionBusHandler.cs asi podemos obtener mas informacion del error.
 2. Revisamos que en el IntranetDbContext esta registrada como Dbset la entidad que esta con problemas en el EntityFrameworkCore
