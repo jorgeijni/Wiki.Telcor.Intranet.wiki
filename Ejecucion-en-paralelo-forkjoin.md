@@ -25,7 +25,7 @@
     }
 
 
-
+## # ** OTRA FORMA DE HACERLO**
 
   show(tarifasId?: number): void {
         const mainJoins = forkJoin([
