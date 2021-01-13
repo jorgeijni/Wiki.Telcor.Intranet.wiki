@@ -1,4 +1,11 @@
-this.showMainSpinner();
+
+    private initialize() {
+        if (this.initialized) {
+            return;
+        }
+
+        this.showMainSpinner();
+       //EJECUTAR EN PARALELO
         let allEntitiesObservable = this._dynamicEntityPropertyDefinitionService.getAllEntities();
         let allEntitiesHasPropertyObservable = this._dynamicEntityPropertyService.getAllEntitiesHasDynamicProperty();
 
@@ -15,3 +22,4 @@ this.showMainSpinner();
                     this.hideMainSpinner();
                 }
             );
+    }
